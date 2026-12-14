@@ -60,5 +60,15 @@
     document.getElementById('poster-note').style.display = 'block';
   }
 </script>
+<!-- Visitor stats: https://chitrachopra.goatcounter.com -->
+<script>
+  window.goatcounter = {
+    path: function() { return location.pathname || '/'; },
+    referrer: function() {
+      return goatcounter.get_query('from') === 'poster' ? 'Poster QR code' : document.referrer;
+    }
+  };
+</script>
+<script data-goatcounter="https://chitrachopra.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
